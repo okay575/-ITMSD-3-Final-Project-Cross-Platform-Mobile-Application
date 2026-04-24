@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Quiz Battle",
+    "slug": "quiz-battle",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "quizbattle",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0a0a1a"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0a0a1a"
+      },
+      "package": "com.quizbattle.app"
+    },
+    "ios": {
+      "bundleIdentifier": "com.quizbattle.app"
+    },
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}
